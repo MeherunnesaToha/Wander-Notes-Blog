@@ -1,0 +1,125 @@
+<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderNotes | Blog</title>
+  <link rel="stylesheet"
+  href="style.css">
+  <style>
+  </style>
+</head>
+<body>
+  <div class="topbar">Stories for curious minds · New articles every week</div>
+
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#home">Wander<span>Notes.</span></a>
+      <div class="navlinks" id="navlinks">
+        <a href="#home">Home</a>
+        <a href="#latest">Latest posts</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+      </div>
+      <div class="nav-actions">
+        <input class="searchbox" type="search" id="searchInput" placeholder="Search posts..." aria-label="Search posts">
+        <button class="subscribe-btn">Subscribe</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">The Sunday Journal</div>
+        <h1>Little stories.<br>Big inspiration.</h1>
+        <p>A thoughtful corner of the internet for travel, everyday living, creativity and the small moments that make life interesting.</p>
+        <a class="primary-btn" href="#latest">Explore the blog ↓</a>
+        <div class="byline">Written with curiosity · Read at your own pace</div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85" alt="Mountain lake surrounded by green hills">
+        <span class="image-label">Travel · Find your quiet place</span>
+      </div>
+    </section>
+
+    <section class="section" id="latest">
+      <div class="section-heading">
+        <div><div class="eyebrow">Fresh from the blog</div><h2>Latest stories</h2></div>
+        <p>Ideas to read, save and share.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All stories</button>
+        <button class="filter" data-category="Travel">Travel</button>
+        <button class="filter" data-category="Lifestyle">Lifestyle</button>
+        <button class="filter" data-category="Food">Food</button>
+        <button class="filter" data-category="Creativity">Creativity</button>
+      </div>
+
+      <div class="layout">
+        <div class="posts" id="posts">
+          <div class="empty" id="empty">No stories found. Try another search.</div>
+        </div>
+
+        <aside class="sidebar">
+          <div class="side-box" id="about">
+            <img class="about-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Blog author portrait">
+            <h3>Hello, reader!</h3>
+            <p>I'm Alex, a curious storyteller collecting useful ideas, places and everyday inspiration. Make yourself comfortable and stay a while.</p>
+          </div>
+          <div class="side-box" id="categories">
+            <h3>Explore topics</h3>
+            <ul class="category-list">
+              <li><button data-side-category="Travel">Travel guides</button><span>02</span></li>
+              <li><button data-side-category="Lifestyle">Slow living</button><span>02</span></li>
+              <li><button data-side-category="Food">Food & recipes</button><span>01</span></li>
+              <li><button data-side-category="Creativity">Creative life</button><span>01</span></li>
+            </ul>
+          </div>
+          <div class="side-box newsletter">
+            <h3>A little note from us</h3>
+            <p>Get new stories and thoughtful ideas in your inbox. No spam, just the good stuff.</p>
+            <form id="subscribeForm">
+              <input type="email" id="email" placeholder="Your email address" required>
+              <button class="primary-btn" type="submit">Join the newsletter</button>
+            </form>
+          </div>
+          <div class="side-box">
+            <h3>Today's reminder</h3>
+            <p>“You don't have to see the whole staircase. Just take the first step.”</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="quote">
+      <p>“Collect moments, not things. Stay curious about the world and kind to yourself.”</p>
+      <small>A note to carry into the week</small>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div><a class="brand" href="#home">Wander<span>Notes.</span></a><p>A blog for curious minds.</p></div>
+      <p>© <span id="year"></span> WanderNotes. Made for readers everywhere.</p>
+      <p><a href="#home">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <div class="modal" id="postModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <article class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close article">×</button>
+      <div class="eyebrow" id="modalCategory"></div>
+      <h2 id="modalTitle"></h2>
+      <div class="byline" id="modalMeta"></div>
+      <img id="modalImage" src="" alt="">
+      <div id="modalText"></div>
+    </article>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
